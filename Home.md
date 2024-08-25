@@ -2,7 +2,7 @@ Welcome to the effective-java wiki!
 
 ## 목차
 ### 2장 객체 생성과 파괴
-아이템 1. 생성자 대신 정적 팩터리 메서드를 고려하라
+[아이템 1. 생성자 대신 정적 팩터리 메서드를 고려하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-1.-%EC%83%9D%EC%84%B1%EC%9E%90-%EB%8C%80%EC%8B%A0-%EC%A0%95%EC%A0%81-%ED%8C%A9%ED%84%B0%EB%A6%AC-%EB%A9%94%EC%84%9C%EB%93%9C%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%98%EB%9D%BC)
 
 아이템 2. 생성자에 매개변수가 많다면 빌더를 고려하라
 
