@@ -14,7 +14,7 @@ Welcome to the effective-java wiki!
 
 아이템 6. 불필요한 객체 생성을 피하라
 
-아이템 7. 다 쓴 객체 참조를 해제하라
+[아이템 7. 다 쓴 객체 참조를 해제하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-7.-%EB%8B%A4-%EC%93%B4-%EA%B0%9D%EC%B2%B4-%EC%B0%B8%EC%A1%B0%EB%A5%BC-%ED%95%B4%EC%A0%9C%ED%95%98%EB%9D%BC)
 
 아이템 8. finalizer와 cleaner 사용을 피하라
 
