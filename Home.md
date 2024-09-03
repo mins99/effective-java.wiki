@@ -27,7 +27,7 @@ Welcome to the effective-java wiki!
 
 아이템 12. toString을 항상 재정의하라
 
-아이템 13. clone 재정의는 주의해서 진행하라
+[아이템 13. clone 재정의는 주의해서 진행하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-13.-clone-%EC%9E%AC%EC%A0%95%EC%9D%98%EB%8A%94-%EC%A3%BC%EC%9D%98%ED%95%B4%EC%84%9C-%EC%A7%84%ED%96%89%ED%95%98%EB%9D%BC)
 
 아이템 14. Comparable을 구현할지 고려하라
 
