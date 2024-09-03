@@ -23,7 +23,7 @@ Welcome to the effective-java wiki!
 ## 3장 모든 객체의 공통 메서드
 아이템 10. equals는 일반 규약을 지켜 재정의하라
 
-아이템 11. equals를 재정의하려거든 hashCode도 재정의하라
+[아이템 11. equals를 재정의하려거든 hashCode도 재정의하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-11.-equals%EB%A5%BC-%EC%9E%AC%EC%A0%95%EC%9D%98%ED%95%98%EB%A0%A4%EA%B1%B0%EB%93%A0-hashCode%EB%8F%84-%EC%9E%AC%EC%A0%95%EC%9D%98%ED%95%98%EB%9D%BC)
 
 아이템 12. toString을 항상 재정의하라
 
