@@ -36,7 +36,7 @@ Welcome to the effective-java wiki!
 
 아이템 16. public 클래스에서는 public 필드가 아닌 접근자 메서드를 사용하라
 
-아이템 17. 변경 가능성을 최소화하라
+[아이템 17. 변경 가능성을 최소화하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-17.-%EB%B3%80%EA%B2%BD-%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%84-%EC%B5%9C%EC%86%8C%ED%99%94%ED%95%98%EB%9D%BC)
 
 아이템 18. 상속보다는 컴포지션을 사용하라
 
