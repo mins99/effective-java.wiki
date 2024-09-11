@@ -44,7 +44,7 @@ Welcome to the effective-java wiki!
 
 아이템 20. 추상 클래스보다는 인터페이스를 우선하라
 
-아이템 21. 인터페이스는 구현하는 쪽을 생각해 설계하라
+[아이템 21. 인터페이스는 구현하는 쪽을 생각해 설계하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-21.-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%8A%94-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-%EC%AA%BD%EC%9D%84-%EC%83%9D%EA%B0%81%ED%95%B4-%EC%84%A4%EA%B3%84%ED%95%98%EB%9D%BC)
 
 아이템 22. 인터페이스는 타입을 정의하는 용도로만 사용하라
 
