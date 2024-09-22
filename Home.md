@@ -57,7 +57,7 @@ Welcome to the effective-java wiki!
 ## 5장 제네릭
 [아이템 26. 로 타입은 사용하지 말라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-26.-%EB%A1%9C-%ED%83%80%EC%9E%85%EC%9D%80-%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80-%EB%A7%90%EB%9D%BC)
 
-아이템 27. 비검사 경고를 제거하라
+[아이템 27. 비검사 경고를 제거하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-27.-%EB%B9%84%EA%B2%80%EC%82%AC-%EA%B2%BD%EA%B3%A0%EB%A5%BC-%EC%A0%9C%EA%B1%B0%ED%95%98%EB%9D%BC)
 
 아이템 28. 배열보다는 리스트를 사용하라
 
