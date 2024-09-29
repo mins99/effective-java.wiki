@@ -86,7 +86,7 @@ Welcome to the effective-java wiki!
 
 아이템 40. @Override 애너테이션을 일관되게 사용하라
 
-아이템 41. 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라
+[아이템 41. 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-41.-%EC%A0%95%EC%9D%98%ED%95%98%EB%A0%A4%EB%8A%94-%EA%B2%83%EC%9D%B4-%ED%83%80%EC%9E%85%EC%9D%B4%EB%9D%BC%EB%A9%B4-%EB%A7%88%EC%BB%A4-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 ## 7장 람다와 스트림
 아이템 42. 익명 클래스보다는 람다를 사용하라
