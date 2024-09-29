@@ -93,8 +93,7 @@ Welcome to the effective-java wiki!
 
 아이템 43. 람다보다는 메서드 참조를 사용하라
 
-아이템 44. 표준 함수형 인터페이스를 사용하라
-
+[아이템 44. 표준 함수형 인터페이스를 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-44.-%ED%91%9C%EC%A4%80-%ED%95%A8%EC%88%98%ED%98%95-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 아이템 45. 스트림은 주의해서 사용하라
 
 아이템 46. 스트림에서는 부작용 없는 함수를 사용하라
