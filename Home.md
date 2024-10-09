@@ -106,7 +106,7 @@ Welcome to the effective-java wiki!
 ## 8장 메서드
 아이템 49. 매개변수가 유효한지 검사하라
 
-아이템 50. 적시에 방어적 복사본을 만들라
+[아이템 50. 적시에 방어적 복사본을 만들라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-50.-%EC%A0%81%EC%8B%9C%EC%97%90-%EB%B0%A9%EC%96%B4%EC%A0%81-%EB%B3%B5%EC%82%AC%EB%B3%B8%EC%9D%84-%EB%A7%8C%EB%93%A4%EB%9D%BC)
 
 아이템 51. 메서드 시그니처를 신중히 설계하라
 
