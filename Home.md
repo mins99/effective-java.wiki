@@ -112,7 +112,8 @@ Welcome to the effective-java wiki!
 
 [아이템 52. 다중정의는 신중히 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-52.-%EB%8B%A4%EC%A4%91%EC%A0%95%EC%9D%98%EB%8A%94-%EC%8B%A0%EC%A4%91%ED%9E%88-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
-아이템 53. 가변인수는 신중히 사용하라
+[아이템 53. 가변인수는 신중히 사용하라
+](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-53.-%EA%B0%80%EB%B3%80%EC%9D%B8%EC%88%98%EB%8A%94-%EC%8B%A0%EC%A4%91%ED%9E%88-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 54. null이 아닌, 빈 컬렉션이나 배열을 반환하라
 
