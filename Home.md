@@ -136,7 +136,7 @@ Welcome to the effective-java wiki!
 
 아이템 63. 문자열 연결은 느리니 주의하라
 
-아이템 64. 객체는 인터페이스를 사용해 참조하라
+[아이템 64. 객체는 인터페이스를 사용해 참조하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-64.-%EA%B0%9D%EC%B2%B4%EB%8A%94-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4-%EC%B0%B8%EC%A1%B0%ED%95%98%EB%9D%BC)
 
 아이템 65. 리플렉션보다는 인터페이스를 사용하라
 
