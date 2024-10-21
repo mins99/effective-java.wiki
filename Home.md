@@ -142,7 +142,7 @@ Welcome to the effective-java wiki!
 
 아이템 66. 네이티브 메서드는 신중히 사용하라
 
-아이템 67. 최적화는 신중히 하라
+[아이템 67. 최적화는 신중히 하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-67.-%EC%B5%9C%EC%A0%81%ED%99%94%EB%8A%94-%EC%8B%A0%EC%A4%91%ED%9E%88-%ED%95%98%EB%9D%BC)
 
 아이템 68. 일반적으로 통용되는 명명 규칙을 따르라
 
