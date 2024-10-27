@@ -147,7 +147,7 @@ Welcome to the effective-java wiki!
 아이템 68. 일반적으로 통용되는 명명 규칙을 따르라
 
 ## 10장 예외
-아이템 69. 예외는 진짜 예외 상황에만 사용하라
+[아이템 69. 예외는 진짜 예외 상황에만 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-69.-%EC%98%88%EC%99%B8%EB%8A%94-%EC%A7%84%EC%A7%9C-%EC%98%88%EC%99%B8-%EC%83%81%ED%99%A9%EC%97%90%EB%A7%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 70. 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라
 
