@@ -157,7 +157,7 @@ Welcome to the effective-java wiki!
 
 아이템 73. 추상화 수준에 맞는 예외를 던지라
 
-아이템 74. 메서드가 던지는 모든 예외를 문서화하라
+[아이템 74. 메서드가 던지는 모든 예외를 문서화하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-74.-%EB%A9%94%EC%84%9C%EB%93%9C%EA%B0%80-%EB%8D%98%EC%A7%80%EB%8A%94-%EB%AA%A8%EB%93%A0-%EC%98%88%EC%99%B8%EB%A5%BC-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EB%9D%BC)
 
 아이템 75. 예외의 상세 메시지에 실패 관련 정보를 담으라
 
