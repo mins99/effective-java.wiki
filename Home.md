@@ -166,7 +166,7 @@ Welcome to the effective-java wiki!
 아이템 77. 예외를 무시하지 말라
 
 ## 11장 동시성
-아이템 78. 공유 중인 가변 데이터는 동기화해 사용하라
+[아이템 78. 공유 중인 가변 데이터는 동기화해 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-78.-%EA%B3%B5%EC%9C%A0-%EC%A4%91%EC%9D%B8-%EA%B0%80%EB%B3%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%8A%94-%EB%8F%99%EA%B8%B0%ED%99%94%ED%95%B4-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 79. 과도한 동기화는 피하라
 
