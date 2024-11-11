@@ -176,7 +176,7 @@ Welcome to the effective-java wiki!
 
 아이템 82. 스레드 안전성 수준을 문서화하라
 
-아이템 83. 지연 초기화는 신중히 사용하라
+[아이템 83. 지연 초기화는 신중히 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-83.-%EC%A7%80%EC%97%B0-%EC%B4%88%EA%B8%B0%ED%99%94%EB%8A%94-%EC%8B%A0%EC%A4%91%ED%9E%88-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 84. 프로그램의 동작을 스레드 스케줄러에 기대지 말라
 
