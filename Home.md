@@ -191,4 +191,4 @@ Welcome to the effective-java wiki!
 
 아이템 89. 인스턴스 수를 통제해야 한다면 readResolve보다는 열거 타입을 사용하라
 
-아이템 90. 직렬화된 인스턴스 대신 직렬화 프록시 사용을 검토하라
+[아이템 90. 직렬화된 인스턴스 대신 직렬화 프록시 사용을 검토하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-90.-%EC%A7%81%EB%A0%AC%ED%99%94%EB%90%9C-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%8C%80%EC%8B%A0-%EC%A7%81%EB%A0%AC%ED%99%94-%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%82%AC%EC%9A%A9%EC%9D%84-%EA%B2%80%ED%86%A0%ED%95%98%EB%9D%BC)
