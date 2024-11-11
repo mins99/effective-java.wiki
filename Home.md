@@ -181,7 +181,7 @@ Welcome to the effective-java wiki!
 아이템 84. 프로그램의 동작을 스레드 스케줄러에 기대지 말라
 
 ## 12장 직렬화
-아이템 85. 자바 직렬화의 대안을 찾으라
+[아이템 85. 자바 직렬화의 대안을 찾으라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-85.-%EC%9E%90%EB%B0%94-%EC%A7%81%EB%A0%AC%ED%99%94%EC%9D%98-%EB%8C%80%EC%95%88%EC%9D%84-%EC%B0%BE%EC%9C%BC%EB%9D%BC)
 
 아이템 86. Serializable을 구현할지는 신중히 결정하라
 
