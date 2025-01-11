@@ -8,7 +8,7 @@ Welcome to the effective-java wiki!
 
 아이템 3. private 생성자나 열거 타입으로 싱글턴임을 보증하라
 
-아이템 4. 인스턴스화를 막으려거든 private 생성자를 사용하라
+[아이템 4. 인스턴스화를 막으려거든 private 생성자를 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-4.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4%ED%99%94%EB%A5%BC-%EB%A7%89%EC%9C%BC%EB%A0%A4%EA%B1%B0%EB%93%A0-private-%EC%83%9D%EC%84%B1%EC%9E%90%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 5. 자원을 직접 명시하지 말고 의존 객체 주입을 사용하라
 
