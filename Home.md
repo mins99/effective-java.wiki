@@ -65,7 +65,7 @@ Welcome to the effective-java wiki!
 
 [아이템 30. 이왕이면 제네릭 메서드로 만들라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-30.-%EC%9D%B4%EC%99%95%EC%9D%B4%EB%A9%B4-%EC%A0%9C%EB%84%A4%EB%A6%AD-%EB%A9%94%EC%84%9C%EB%93%9C%EB%A1%9C-%EB%A7%8C%EB%93%A4%EB%9D%BC)
 
-아이템 31. 한정적 와일드카드를 사용해 API 유연성을 높이라
+[아이템 31. 한정적 와일드카드를 사용해 API 유연성을 높이라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-31.-%ED%95%9C%EC%A0%95%EC%A0%81-%EC%99%80%EC%9D%BC%EB%93%9C%EC%B9%B4%EB%93%9C%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4-API-%EC%9C%A0%EC%97%B0%EC%84%B1%EC%9D%84-%EB%86%92%EC%9D%B4%EB%9D%BC)
 
 아이템 32. 제네릭과 가변인수를 함께 쓸 때는 신중하라
 
