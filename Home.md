@@ -72,7 +72,7 @@ Welcome to the effective-java wiki!
 아이템 33. 타입 안전 이종 컨테이너를 고려하라
 
 ## 6장 열거 타입과 애너테이션
-아이템 34. int 상수 대신 열거 타입을 사용하라
+[아이템 34. int 상수 대신 열거 타입을 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-34.-int-%EC%83%81%EC%88%98-%EB%8C%80%EC%8B%A0-%EC%97%B4%EA%B1%B0-%ED%83%80%EC%9E%85%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 35. ordinal 메서드 대신 인스턴스 필드를 사용하라
 
