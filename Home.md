@@ -122,7 +122,7 @@ Welcome to the effective-java wiki!
 아이템 56. 공개된 API 요소에는 항상 문서화 주석을 작성하라
 
 ## 9장 일반적인 프로그래밍 원칙
-아이템 57. 지역변수의 범위를 최소화하라
+[아이템 57. 지역변수의 범위를 최소화하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-57.-%EC%A7%80%EC%97%AD%EB%B3%80%EC%88%98%EC%9D%98-%EB%B2%94%EC%9C%84%EB%A5%BC-%EC%B5%9C%EC%86%8C%ED%99%94%ED%95%98%EB%9D%BC)
 
 아이템 58. 전통적인 for 문보다는 for-each 문을 사용하라
 
