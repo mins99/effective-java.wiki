@@ -124,7 +124,7 @@ Welcome to the effective-java wiki!
 ## 9장 일반적인 프로그래밍 원칙
 [아이템 57. 지역변수의 범위를 최소화하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-57.-%EC%A7%80%EC%97%AD%EB%B3%80%EC%88%98%EC%9D%98-%EB%B2%94%EC%9C%84%EB%A5%BC-%EC%B5%9C%EC%86%8C%ED%99%94%ED%95%98%EB%9D%BC)
 
-아이템 58. 전통적인 for 문보다는 for-each 문을 사용하라
+[아이템 58. 전통적인 for 문보다는 for-each 문을 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-58.-%EC%A0%84%ED%86%B5%EC%A0%81%EC%9D%B8-for-%EB%AC%B8%EB%B3%B4%EB%8B%A4%EB%8A%94-for%E2%80%90each-%EB%AC%B8%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
 아이템 59. 라이브러리를 익히고 사용하라
 
