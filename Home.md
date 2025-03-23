@@ -172,9 +172,9 @@ Welcome to the effective-java wiki!
 
 아이템 80. 스레드보다는 실행자, 태스크, 스트림을 애용하라
 
-아이템 81. wait와 notify보다는 동시성 유틸리티를 애용하라
+[아이템 81. wait와 notify보다는 동시성 유틸리티를 애용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-81.-wait%EC%99%80-notify%EB%B3%B4%EB%8B%A4%EB%8A%94-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0%EB%A5%BC-%EC%95%A0%EC%9A%A9%ED%95%98%EB%9D%BC)
 
-아이템 82. 스레드 안전성 수준을 문서화하라
+[아이템 82. 스레드 안전성 수준을 문서화하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-82.-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%95%88%EC%A0%84%EC%84%B1-%EC%88%98%EC%A4%80%EC%9D%84-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EB%9D%BC)
 
 [아이템 83. 지연 초기화는 신중히 사용하라](https://github.com/mins99/effective-java/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-83.-%EC%A7%80%EC%97%B0-%EC%B4%88%EA%B8%B0%ED%99%94%EB%8A%94-%EC%8B%A0%EC%A4%91%ED%9E%88-%EC%82%AC%EC%9A%A9%ED%95%98%EB%9D%BC)
 
